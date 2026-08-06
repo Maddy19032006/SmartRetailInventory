@@ -1,0 +1,7 @@
+ID,Name,Category,CurrentStock,Profit,PredictedDemand
+101,Laptop,Electronics,45,900000.0,55
+102,Phone,Electronics,43,640000.0,67
+104,Table,Furniture,51,45000.0,37
+103,Chair,Furniture,112,40000.0,64
+106,Book,Stationery,155,12000.0,151
+105,Pen,Stationery,170,3500.0,290
